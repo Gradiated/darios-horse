@@ -1,5 +1,7 @@
 # Dario’s Horse
 
+![Six horses race towards the Capitol in Dario’s Horse. One has rocket boosters.](og.png)
+
 An 800-metre arcade parody from Washington, DC to a datacentre. You’re Dario Amodei. Your horse whispers affirmations as you race. The race, characters’ actions and horse’s advice are fictional.
 
 Open [index.html](index.html) in a browser. The horses, soundtrack, effects and 23 on-screen affirmations are embedded. No build or account needed.
