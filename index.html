@@ -247,7 +247,7 @@ main:not(.finished) #replay,main:not(.finished) #cta {display:none}
 }
 </style>
 <main>
-<canvas width="640" height="416" tabindex="0" id="screen" aria-label="You are Dario Amodei riding Claude. Hold Space to pace, tap for GPUs, steer with the arrow keys and press Shift for reassurance."></canvas>
+<canvas width="640" height="416" tabindex="0" id="screen" aria-label="You are Dario Amodei. Your horse whispers affirmations. Hold Space to pace, tap for GPUs, steer with the arrow keys and press Shift for reassurance."></canvas>
 <nav aria-label="Race controls">
   <button id="left" aria-label="Steer left">◀</button>
   <button id="right" aria-label="Steer right">▶</button>
@@ -567,7 +567,7 @@ function caption(s, y) {
   poly(dark, 316, bottom, 331, bottom, 321, bottom + 13);
   poly('#fff8de', 318, bottom - 2, 328, bottom - 2, 321, bottom + 8);
   rows.forEach((r, i) => txt(r, 320, y + 3 + 22 * i, 19, dark, 'center', 0, true));
-  txt('CLAUDE WHISPERS', 320, y - 23, 14, gold, 'center', 3, true)
+  txt('DARIO’S HORSE WHISPERS', 320, y - 23, 14, gold, 'center', 3, true)
 }
 
 function tone(freq, duration = .08, vol = .025, type = 'square', fall = 1) {
@@ -1171,13 +1171,13 @@ function render() {
     txt('THE WASHINGTON STAKES     ★     800 M', 320, 85, 16, 'white', 'center', 4, true);
     box(0, 355, 640, 61, '#10183bf5');
     txt('YOU ARE DARIO AMODEI', 320, 383, 25, gold, 'center', 0, true);
-    txt('Your horse is Claude. Your job is to pace the frontier.', 320, 404, 15, 'white', 'center', 0);
+    txt('Pace the frontier. Listen to your horse.', 320, 404, 15, 'white', 'center', 0);
     return
   }
   if (mode === 'done') {
     box(0, 0, 640, 416, '#0c0a2da9');
     logo(position === 1 ? 'PHOTO FINISH!' : 'OUTPACED!', 320, 86, 48);
-    txt('DARIO AMODEI   /   CLAUDE', 320, 130, 19);
+    txt('DARIO AMODEI', 320, 130, 19);
     txt(position + ['', 'ST', 'ND', 'RD', 'TH', 'TH', 'TH'][position] + '   •   ' + finishTime.toFixed(2) + ' SEC', 320, 186, 36, gold, 'center', 5, true);
     box(0, 224, 640, 192, '#10183bee');
     txt('Don’t let the frontier labs run your race.', 320, 271, 26, 'white');

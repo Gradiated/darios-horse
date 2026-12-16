@@ -1,6 +1,6 @@
 # Dario’s Horse
 
-An 800-metre arcade parody from Washington, DC to a datacentre. You’re Dario Amodei, riding Claude. The race, characters’ actions and horse’s advice are fictional.
+An 800-metre arcade parody from Washington, DC to a datacentre. You’re Dario Amodei. Your horse whispers affirmations as you race. The race, characters’ actions and horse’s advice are fictional.
 
 Open [index.html](index.html) in a browser. The horses, sounds and 23 whispered lines are embedded. No build or account needed.
 
